@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a problem with this repository (broken link, wrong content, etc.)
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+        Please search [existing issues](https://github.com/Zor0000/skills-introduction-to-github/issues) first.
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: A clear and concise description of the bug.
+      placeholder: The README links to a page that no longer exists.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: How can we reproduce the problem?
+      placeholder: |
+        1. Go to '...'
+        2. Click on '...'
+        3. See the error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: input
+    id: link
+    attributes:
+      label: Affected file or URL
+      description: Which file or page is affected?
+      placeholder: https://github.com/Zor0000/skills-introduction-to-github/blob/main/README.md
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Browser, operating system, or anything else that might help.
+      placeholder: |
+        - Browser: Chrome 130
+        - OS: Windows 11
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: If applicable, add screenshots to help explain the problem.
+    validations:
+      required: false

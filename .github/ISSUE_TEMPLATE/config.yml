@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: GitHub Skills
+    url: https://learn.github.com/skills
+    about: Explore more hands-on GitHub exercises and tutorials.
